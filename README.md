@@ -32,3 +32,15 @@ Alat: ChatGPT
 Untuk apa: Membantu memahami materi perulangan bersarang, penggunaan break dan continue, serta pengerjaan TODO pada program SiNilai v0.5, terutama dalam perhitungan rata-rata kelas, nilai tertinggi, dan sebaran huruf mutu.
 
 Cara memeriksanya: Memeriksa kembali kode program, menjalankan program menggunakan data dari contoh_masukan.txt, dan mencocokkan hasil keluaran dengan contoh pada modul praktikum.
+
+p07
+Alat yang digunakan: ChatGPT.
+
+Prompt yang diberikan:
+Saya meminta ChatGPT untuk membantu memahami materi praktikum P07 tentang penggunaan tipe data string, pengolahan teks, dan validasi input pada bahasa C++. Saya juga meminta panduan untuk menyelesaikan setiap TODO pada file sinilai_v06_awal.cpp, mulai dari validasi jumlah mahasiswa, validasi nama agar tidak kosong atau mengandung angka, merapikan penulisan nama, hingga validasi nilai kehadiran, mingguan, UTS, dan UAS. Selain itu, saya meminta bantuan untuk memahami penggunaan getline(), cin.clear(), dan cin.ignore(), serta cara menguji program menggunakan file contoh_masukan.txt.
+
+Umpan balik dari AI:
+ChatGPT memberikan penjelasan mengenai fungsi setiap bagian kode dan contoh penulisan kode C++ untuk menyelesaikan TODO. ChatGPT juga memberikan arahan untuk memperbaiki validasi input, menangani kesalahan saat pengguna memasukkan data, dan merapikan nama mahasiswa. Selain itu, ChatGPT membantu menjelaskan hasil pengujian program dan menunjukkan bagian kode yang perlu diperiksa ketika ditemukan kesalahan.
+
+Cara memeriksanya:
+Saya memeriksa kembali kode yang diberikan dengan mencocokkannya dengan instruksi pada modul. Setelah itu, saya menjalankan program melalui VS Code dan melakukan pengujian menggunakan beberapa jenis masukan, seperti nama kosong, nama yang mengandung angka, input bukan angka, serta nilai di luar rentang 0–100. Saya juga menjalankan program menggunakan contoh_masukan.txt untuk memastikan data mahasiswa terbaca dengan benar dan hasil laporan kelas sesuai dengan contoh pada modul.
