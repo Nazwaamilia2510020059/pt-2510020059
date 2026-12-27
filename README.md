@@ -1,27 +1,46 @@
-# P15 dan P16 Tugas Besar (Proyek Mandiri)
+# Deklarasi AI
+AI yang digunakan: ChatGPT
+P01 — Dasar Pemrograman
+Pada P01, saya menggunakan ChatGPT untuk membantu memahami dasar-dasar pemrograman C++ dan bagian kode yang masih membingungkan. Saya juga menggunakan ChatGPT untuk membantu memahami error yang muncul saat menjalankan program dan mencari tahu cara memperbaikinya.
 
-Folder pendukung tugas besar Pemrograman Terstruktur: satu program konsol bertema pilihan sendiri
-yang dirancang dan dibangun fitur intinya pada Pertemuan 15, lalu dikembangkan, disimpan ke berkas,
-dikumpulkan, dan didemonstrasikan sebagai UAS pada Pertemuan 16. Tidak ada kunci: setiap program
-berbeda. Ketentuan lengkap ada di `03_Modul/Modul_P15_16_Tugas_Besar.docx`.
+P02 — SiNilai v0.1
+Pada P02, saya menggunakan ChatGPT untuk membantu memahami materi tipe data dan pengerjaan program SiNilai v0.1. ChatGPT juga membantu menjelaskan kode yang belum saya pahami dan membantu ketika saya menemukan error saat menjalankan program. Selain itu, saya menggunakan ChatGPT untuk membantu memahami langkah-langkah penggunaan Git dan GitHub untuk menyimpan hasil praktikum.
 
-## Isi
+P03 — Ekspresi dan Operator Aritmetika
+Pada P03, saya menggunakan ChatGPT untuk membantu memahami materi operator aritmetika dan cara kerja ekspresi dalam C++. Saya juga menggunakan ChatGPT saat mengerjakan SiNilai v0.2, terutama untuk memahami bagian TODO, perhitungan nilai akhir, dan mengecek hasil program.
 
-| Berkas | Kegunaan |
-|---|---|
-| `kerangka_awal.cpp` | Kerangka tahap 1 yang netral tema: `main` bermenu, `bacaBulat`, `struct Catatan` contoh, stub fitur, stub `muatDaftar` dan `simpanDaftar`. Dibangun dengan 14 warning `unused parameter` yang hilang saat fungsi dirinci. Ganti nama struct, ruang, menu, dan fungsi sesuai rancangan sendiri |
-| `rancangan_template.md` | Kerangka `rancangan.md` yang mengikuti enam bagian Format Rancangan Top-Down (03_Modul) |
-| `catatan_template.md` | Kerangka `catatan.md` (catatan singkat setengah sampai satu halaman) yang dikumpulkan bersama kode |
-| `.vscode/`, `.gitignore` | Sama dengan pertemuan sebelumnya; salin ke folder tugas besar |
+Pemeriksaan Hasil AI
+Setelah mendapat bantuan dari ChatGPT, saya tetap mencoba menjalankan program sendiri di VS Code dan membandingkan hasilnya dengan yang ada di modul. Jika terdapat error, saya melihat pesan dari compiler dan mencoba memperbaikinya kembali.
 
-## Yang dikumpulkan mahasiswa
+P04 
+Pada P04 ini saya menggunakan ChatGPT untuk membantu mengerjakan program SiNilai v0.3, terutama pada bagian TODO untuk menentukan huruf mutu, status kelulusan, dan keterangan. Saya juga menggunakan ChatGPT untuk memahami cara kerja if-else bertingkat, bool, dan switch pada program tersebut.
 
-Folder `tugas_besar` di repository `pt-NPM` berisi `rancangan.md`, `<tema>.cpp`, berkas data teks
-hasil program, dan `catatan.md`; commit Pertemuan 15 ("Tugas besar: rancangan dan fitur inti") dan
-Pertemuan 16 ("Tugas besar: versi akhir") harus terpisah. UAS dikerjakan di rumah: tidak ada zip; yang
-diserahkan ke LMS hanya tautan folder GitHub dan tautan video demo di YouTube (tidak publik). Label AI 0
-untuk seluruh tugas besar.
+p05
+AI yang digunakan: ChatGPT
 
-## Deklarasi AI
+Prompt yang digunakan:
+“Jelaskan cara mengerjakan TODO pada program SiNilai v0.4 menggunakan perulangan do-while dan for.”
+“Bantu periksa bagian perulangan, perhitungan total nilai, jumlah mahasiswa yang lulus, dan rekap nilai.”
+“Bantu mengatasi error saat menjalankan compiler C++ di Git Bash.”
 
-Tuliskan AI yang digunakan, prompt, dan umpan balik AI
+Umpan balik dan evaluasi AI:
+AI membantu menjelaskan urutan pengerjaan TODO, memberikan contoh kode, serta membantu memahami cara menjalankan program melalui terminal. Saya memeriksa dan menerapkan saran tersebut pada kode program, kemudian mencoba menjalankan program untuk menguji hasilnya.
+
+p06
+Label AI: 1
+Alat: ChatGPT
+Untuk apa: Membantu memahami materi perulangan bersarang, penggunaan break dan continue, serta pengerjaan TODO pada program SiNilai v0.5, terutama dalam perhitungan rata-rata kelas, nilai tertinggi, dan sebaran huruf mutu.
+
+Cara memeriksanya: Memeriksa kembali kode program, menjalankan program menggunakan data dari contoh_masukan.txt, dan mencocokkan hasil keluaran dengan contoh pada modul praktikum.
+
+p07
+Alat yang digunakan: ChatGPT.
+
+Prompt yang diberikan:
+Saya meminta ChatGPT untuk membantu memahami materi praktikum P07 tentang penggunaan tipe data string, pengolahan teks, dan validasi input pada bahasa C++. Saya juga meminta panduan untuk menyelesaikan setiap TODO pada file sinilai_v06_awal.cpp, mulai dari validasi jumlah mahasiswa, validasi nama agar tidak kosong atau mengandung angka, merapikan penulisan nama, hingga validasi nilai kehadiran, mingguan, UTS, dan UAS. Selain itu, saya meminta bantuan untuk memahami penggunaan getline(), cin.clear(), dan cin.ignore(), serta cara menguji program menggunakan file contoh_masukan.txt.
+
+Umpan balik dari AI:
+ChatGPT memberikan penjelasan mengenai fungsi setiap bagian kode dan contoh penulisan kode C++ untuk menyelesaikan TODO. ChatGPT juga memberikan arahan untuk memperbaiki validasi input, menangani kesalahan saat pengguna memasukkan data, dan merapikan nama mahasiswa. Selain itu, ChatGPT membantu menjelaskan hasil pengujian program dan menunjukkan bagian kode yang perlu diperiksa ketika ditemukan kesalahan.
+
+Cara memeriksanya:
+Saya memeriksa kembali kode yang diberikan dengan mencocokkannya dengan instruksi pada modul. Setelah itu, saya menjalankan program melalui VS Code dan melakukan pengujian menggunakan beberapa jenis masukan, seperti nama kosong, nama yang mengandung angka, input bukan angka, serta nilai di luar rentang 0–100. Saya juga menjalankan program menggunakan contoh_masukan.txt untuk memastikan data mahasiswa terbaca dengan benar dan hasil laporan kelas sesuai dengan contoh pada modul.

@@ -10,6 +10,7 @@
                 "UNICODE",
                 "_UNICODE"
             ],
+            "intelliSenseMode": "windows-gcc-x64",
             "compilerPath": "C:\\laragon\\msys64\\ucrt64\\bin\\g++.exe"
         }
     ],
