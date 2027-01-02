@@ -1,0 +1,3 @@
+Kopi Susu|15000|20|0
+Americano|12000|15|0
+Cappuccino|18000|10|0

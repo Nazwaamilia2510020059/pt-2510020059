@@ -2,13 +2,14 @@
 #include <iomanip>
 #include <iostream>
 #include <string>
+#include <sstream>
+#include <stdexcept>
 
 using namespace std;
 
-const int MAKS = 100;             // daya tampung larik
-const string BERKAS = "data.txt"; // ganti sesuai tema, misal aset.txt
+const int MAKS = 100;             
+const string BERKAS = "data.txt"; 
 
-// TODO rancangan bagian 2: satu kotak per catatan. Ganti nama dan ruangnya sesuai tema.
 struct Menu
 {
     string namaMenu;
@@ -33,13 +34,18 @@ bool simpanDaftar(const Menu daftar[], int jumlah, string nama_berkas);
 
 int main()
 {
-    Menu daftar[MAKS] = {
-        {"Kopi Susu", 15000, 20, 0},
-        {"Americano", 12000, 15, 0},
-        {"Cappuccino", 18000, 10, 0}};
+   Menu daftar[MAKS];
+int jumlah = muatDaftar(daftar, BERKAS);
+int pilihan;
+if (jumlah == -1) {
+jumlah = 3;
 
-    int jumlah = 3;
-    int pilihan;
+daftar[0] = {"Kopi Susu", 15000, 20, 0};
+daftar[1] = {"Americano", 12000, 15, 0};
+daftar[2] = {"Cappuccino", 18000, 10, 0};
+
+simpanDaftar(daftar, jumlah, BERKAS);
+}
     cout << "=== KASIR KEDAI KOPI ===\n";
     do
     {
@@ -157,7 +163,7 @@ for (int i = 0; i < jumlah; i++)
 }
 if (!ditemukan)
 {
-    cout << "Menu tidak ditemukan.\n";
+    cout << "Menu dengan kata kunci' " << cari << "' tidak ditemukan.\n";
 }
 }
 void cetakRekap(const Menu daftar[], int jumlah)
@@ -199,10 +205,76 @@ void cetakRekap(const Menu daftar[], int jumlah)
 // Fungsi penyimpanan untuk Pertemuan 16
 int muatDaftar(Menu daftar[], string nama_berkas)
 {
-    return 0;
+ifstream file(nama_berkas);
+
+if (!file.is_open()) {
+    return -1;
 }
+
+string baris;
+int jumlah = 0;
+int nomorBaris = 0;
+
+while (getline(file, baris)) {
+    nomorBaris++;
+
+    stringstream ss(baris);
+    string nama, harga, stok, terjual;
+
+    if (!getline(ss, nama, '|') ||
+        !getline(ss, harga, '|') ||
+        !getline(ss, stok, '|') ||
+        !getline(ss, terjual, '|')) {
+        cout << "Baris " << nomorBaris
+             << " rusak dan dilewati.\n";
+        continue;
+    }
+
+    try {
+        size_t a, b, c;
+
+        int h = stoi(harga, &a);
+        int s = stoi(stok, &b);
+        int t = stoi(terjual, &c);
+
+        if (a != harga.size() ||
+            b != stok.size() ||
+            c != terjual.size() ||
+            nama.empty() || h < 0 || s < 0 || t < 0) {
+            throw invalid_argument("Data tidak valid");
+        }
+
+        if (jumlah < MAKS) {
+            daftar[jumlah] = {nama, h, s, t};
+            jumlah++;
+        }
+    }
+    catch (...) {
+        cout << "Baris " << nomorBaris
+             << " rusak dan dilewati.\n";
+    }
+}
+
+file.close();
+return jumlah;
+}
+
 bool simpanDaftar(const Menu daftar[], int jumlah,
-                  string nama_berkas)
+string nama_berkas)
 {
+ofstream file(nama_berkas);
+
+if (!file.is_open()) {
     return false;
+}
+
+for (int i = 0; i < jumlah; i++) {
+    file << daftar[i].namaMenu << "|"
+         << daftar[i].harga << "|"
+         << daftar[i].stok << "|"
+         << daftar[i].terjual << "\n";
+}
+
+file.close();
+return true;
 }
